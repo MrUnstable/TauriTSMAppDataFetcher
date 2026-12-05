@@ -91,18 +91,17 @@ namespace TauriTSMAppDataFetcher
             else
                 ValidateWoWDirectory();
 
-+            // Stormforge (Mistblade/Sheilun) is closed, so it is no longer offered.
-+            if (Settings.Default.SelectedServer == (int)Servers.Stormforge)
-+            {
-+                Settings.Default.SelectedServer = (int)Servers.Both;
-+                Settings.Default.Save();
-+            }
-+
+            // Stormforge (Mistblade/Sheilun) is closed, so it is no longer offered.
+            if (Settings.Default.SelectedServer == (int)Servers.Stormforge)
+            {
+                Settings.Default.SelectedServer = (int)Servers.Both;
+                Settings.Default.Save();
+            }
 
             foreach (var item in Enum.GetValues(typeof(Servers)).Cast<Servers>())
             {
-+               if (item == Servers.Stormforge)
-+                    continue;   
+               if (item == Servers.Stormforge)
+				   continue;   
 				serverSelectorCombo.Items.Add(item);
             }
 
