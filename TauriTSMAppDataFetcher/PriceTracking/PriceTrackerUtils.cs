@@ -68,14 +68,13 @@ namespace TauriTSMAppDataFetcher.PriceTracking
                         }
                     };
                      
-                    string baseUrl = "https://tsm.topsoft4u.com/check-prices?realms[tauri]={0}&realms[mistblade]={1}&realms[sheilun]={2}";
+                    string baseUrl = Settings.Default.Endpoint.TrimEnd('/') + "/check-prices?realms[tauri]={0}&realms[mistblade]={1}&realms[sheilun]={2}";
                     string calculatedUrl = null;
                     Servers selectedRealm = (Servers)Settings.Default.SelectedServer;
                     switch (selectedRealm)
                     {
+						// "Both" meant Tauri + Stormforge. Stormforge (Mistblade/Sheilun) is closed, so only Tauri/Evermoon is left.
                         case Servers.Both:
-                            MessageBox.Show("You cannot track items for both realms");
-                            return;
                         case Servers.Tauri:
                             calculatedUrl = string.Format(baseUrl, 1, 0, 0);
                             break;

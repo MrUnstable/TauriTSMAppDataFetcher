@@ -61,7 +61,7 @@ namespace TauriTSMAppDataFetcher.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("https://tsm.topsoft4u.com")]
+        [global::System.Configuration.DefaultSettingValueAttribute("https://tsm-appdata.solidsnacc.workers.dev")]
         public string Endpoint {
             get {
                 return ((string)(this["Endpoint"]));

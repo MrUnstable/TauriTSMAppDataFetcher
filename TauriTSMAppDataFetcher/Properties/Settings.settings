@@ -12,7 +12,7 @@
       <Value Profile="(Default)">0</Value>
     </Setting>
     <Setting Name="Endpoint" Type="System.String" Scope="User">
-      <Value Profile="(Default)">https://tsm.topsoft4u.com</Value>
+      <Value Profile="(Default)">https://tsm-appdata.solidsnacc.workers.dev</Value>
     </Setting>
   </Settings>
 </SettingsFile>
